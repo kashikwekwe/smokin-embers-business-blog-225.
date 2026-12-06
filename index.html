@@ -1,0 +1,506 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smokin Embers 225 | Business Blog</title>
+
+<meta name="description" content="Smokin Embers 225 business blog featuring corporate social responsibility and business ethics.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f2ed;
+    color: #333;
+    line-height: 1.8;
+}
+
+/* HEADER */
+
+header {
+    background: #171717;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    color: #e6a23c;
+    font-size: 34px;
+    letter-spacing: 3px;
+}
+
+header .tagline {
+    color: #ddd;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* NAVIGATION */
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    margin: 5px 13px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e6a23c;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 420px;
+    background:
+    linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.72)),
+    url("https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1600&q=85");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero h2 {
+    color: #e6a23c;
+    font-size: 43px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #c77c20;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #965711;
+}
+
+/* MAIN CONTENT */
+
+.container {
+    width: 90%;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.intro {
+    text-align: center;
+    padding: 55px 15px;
+}
+
+.intro h2 {
+    color: #9b5a19;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* ARTICLE CARDS */
+
+.blog-post {
+    background: white;
+    padding: 45px;
+    margin: 35px 0;
+    border-radius: 8px;
+    border-top: 5px solid #c77c20;
+    box-shadow: 0 4px 15px rgba(0,0,0,.07);
+}
+
+.article-label {
+    color: #b36b1c;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.blog-post h2 {
+    color: #222;
+    font-size: 28px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.author {
+    color: #888;
+    font-size: 14px;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+.author strong {
+    color: #444;
+    font-style: normal;
+}
+
+.blog-post p {
+    font-size: 16px;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+/* HASHTAGS */
+
+.hashtags {
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+    margin-top: 25px;
+}
+
+.hashtags span {
+    display: inline-block;
+    color: #a45d18;
+    font-weight: bold;
+    font-size: 13px;
+    margin: 4px 8px 4px 0;
+}
+
+/* REFERENCES */
+
+.references {
+    background: white;
+    padding: 40px;
+    margin: 40px 0;
+    border-radius: 8px;
+    border-top: 5px solid #c77c20;
+    box-shadow: 0 4px 15px rgba(0,0,0,.07);
+}
+
+.references h2 {
+    color: #9b5a19;
+    margin-bottom: 25px;
+}
+
+.references p {
+    margin-bottom: 18px;
+    padding-left: 30px;
+    text-indent: -30px;
+    overflow-wrap: anywhere;
+}
+
+.references a {
+    color: #a45d18;
+    text-decoration: none;
+}
+
+.references a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+
+footer {
+    background: #171717;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+    margin-top: 60px;
+}
+
+footer h2 {
+    color: #e6a23c;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #ddd;
+}
+
+footer .copyright {
+    margin-top: 20px;
+    color: #999;
+    font-size: 12px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media(max-width: 768px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        margin: 5px 7px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 330px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .blog-post {
+        padding: 25px 20px;
+    }
+
+    .blog-post h2 {
+        font-size: 23px;
+    }
+
+    .blog-post p {
+        text-align: left;
+        font-size: 15px;
+    }
+
+    .references {
+        padding: 25px 20px;
+    }
+
+    .container {
+        width: 94%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+    <h1>SMOKIN EMBERS 225</h1>
+
+    <p class="tagline">
+        Good Food. Responsible Business. Stronger Communities.
+    </p>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#article1">Corporate Responsibility</a>
+        <a href="#article2">Business Ethics</a>
+        <a href="#references">References</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+    <div>
+        <h2>More Than Great Food</h2>
+
+        <p>
+            Building a business founded on responsibility,
+            integrity and community values.
+        </p>
+
+        <a href="#article1" class="btn">
+            Explore Our Articles
+        </a>
+    </div>
+</section>
+
+<main class="container">
+
+<!-- ABOUT SECTION -->
+
+<section class="intro" id="about">
+
+    <h2>Welcome to Smokin Embers 225</h2>
+
+    <p>
+        At Smokin Embers 225, we believe that successful business
+        involves more than providing quality food and excellent
+        customer service. We are committed to responsible business
+        practices, ethical relationships, and making a positive
+        contribution to our community.
+    </p>
+
+</section>
+
+<!-- ARTICLE ONE -->
+
+<article class="blog-post" id="article1">
+
+    <div class="article-label">
+        ARTICLE 01 | CORPORATE SOCIAL RESPONSIBILITY
+    </div>
+
+    <h2>
+        Corporate Social Responsibility: Building a Business That Gives Back
+    </h2>
+
+    <p>
+        At Smokin Embers 225, we believe that running a successful business involves more than providing quality food and excellent customer service. Also, it involves acknowledging our obligation to human beings and communities in which our business operates. Corporate social responsibility (CSR) allows companies to think about the consequences of their decisions on the employees, customers, suppliers, communities, and society (OpenStax, 2022a). We continue to think that good business practice is a major component of our business practices.
+    </p>
+
+    <p>
+        First, we know that our customers and community members are key to our success. As a result, our goal is to create positive relationships by treating our clients with respect, being mindful of their business choices, and being thoughtful of the community's needs. Furthermore, in addition to charitable work, social responsibility also entails ethical and legal behaviour, as well as business decisions and actions that contribute toward the long-term sustainability of the business (OpenStax, 2022a). These tasks lay the foundation for a business organization that has a positive social impact.
+    </p>
+
+    <p>
+        In addition, we know that good business practices can improve our trust with customers and the reputation of the brand. When it comes to spending money, customers take into account how businesses behave. Thus, taking care of individuals and society at large can facilitate building meaningful relationships with clients. We, too, realize that community involvement should be real and a part of their populations' needs and not an attempt to use them for publicity.
+    </p>
+
+    <p>
+        Furthermore, we consider it essential that the environmental and societal impact of our daily activities is taken into account when growing responsibly. This also means being aware of how resources are utilized, minimizing avoidable waste wherever possible and having responsible relationships with suppliers. As we grow, we strive to be of service in a positive way to our community.
+    </p>
+
+    <p>
+        We aim to create a business that customers will value not just for the things we make, but for the values we uphold. We welcome our customers and community members to support responsible local businesses with us. By teaming up, we can grow a community united by good business practices.
+    </p>
+
+    <div class="hashtags">
+        <span>#CorporateSocialResponsibility</span>
+        <span>#ResponsibleBusiness</span>
+        <span>#CommunityCommitment</span>
+        <span>#Sustainability</span>
+    </div>
+
+</article>
+
+<!-- ARTICLE TWO -->
+
+<article class="blog-post" id="article2">
+
+    <div class="article-label">
+        ARTICLE 02 | BUSINESS ETHICS
+    </div>
+
+    <h2>
+        Business Ethics: Building Trust Through Integrity and Fairness
+    </h2>
+
+    <p>
+        At Smokin Embers 225, we understand that a successful business depends on more than sales. It relies on faith. Business ethics is the catalogue of rules that describe what is right, fair, and responsible. Thus, we should have ethical interactions with customers, employees, suppliers, and the community.
+    </p>
+
+    <p>
+        Honesty and transparency are fundamental to gaining customer confidence first. We seek to convey information clearly on our products, prices, and services in a way that enables the customer to make their decision. Being fair to customers also means taking time to hear and respect their concerns. With open and honest communication and steady business action, businesses build better relationships with customers.
+    </p>
+
+    <p>
+        Furthermore, ethical conduct does not stop with dealing with customers. These include the ways in which businesses work with suppliers and towards employees. OpenStax (2022b) identifies compensation, management, workplace culture, and employee learning and development as parts of employer–employee relationships. Thus, the roles of respectful treatment, clear expectations, and fairness are crucial when establishing a responsible working atmosphere.
+    </p>
+
+    <p>
+        Likewise, suppliers and business partners should be treated fairly and with respect. Ethical relationships are based on clear communication, responsible agreements, and adherence to the law. Social issues also need to be taken into account, such as workplace safety, human rights, and responsible supply chain practice (OpenStax, 2022b). These factors contribute to the setting of relationships involving accountability and respect.
+    </p>
+
+    <p>
+        Ethical behavior, however, is not demonstrated in statements. It should be an integral part of regular decisions. An accurate response to customer feedback, a wise response to customers' concerns, and not making misleading promotional statements can show customer accountability. In addition, a valuable and informative article aids business communication, and blogs that provide value to users go beyond product sales (Mailchimp, 2022). Therefore, transparency of communication through our website and marketing channels can help to gain credibility.
+    </p>
+
+    <p>
+        We want Smokin Embers 225 to be seen as a business that upholds integrity, fairness, and customer good faith. Our philosophy is to make responsible choices and build positive relationships as we mature. Ethical business practice is not just the right thing to do; it is critical to long-term success.
+    </p>
+
+    <div class="hashtags">
+        <span>#BusinessEthics</span>
+        <span>#CustomerTrust</span>
+        <span>#IntegrityInBusiness</span>
+    </div>
+
+</article>
+
+<!-- REFERENCES -->
+
+<section class="references" id="references">
+
+    <h2>References</h2>
+
+    <p>
+        Constant Contact. (2026, August 5).
+        How to market your small business on a shoestring budget.
+        <a href="https://www.constantcontact.com/blog/"
+        target="_blank" rel="noopener noreferrer">
+        https://www.constantcontact.com/blog/
+        </a>
+    </p>
+
+    <p>
+        Mailchimp. (2022).
+        How to write a blog post: 6 steps + tips.
+        <a href="https://mailchimp.com/resources/how-to-write-blog-post/"
+        target="_blank" rel="noopener noreferrer">
+        https://mailchimp.com/resources/how-to-write-blog-post/
+        </a>
+    </p>
+
+    <p>
+        OpenStax. (2022a).
+        Managing a socially responsible business.
+        In <i>Introduction to business</i>.
+        <a href="https://openstax.org/books/introduction-business/pages/2-3-managing-a-socially-responsible-business"
+        target="_blank" rel="noopener noreferrer">
+        https://openstax.org/books/introduction-business/pages/2-3-managing-a-socially-responsible-business
+        </a>
+    </p>
+
+    <p>
+        OpenStax. (2022b).
+        Trends in ethics and corporate social responsibility.
+        In <i>Introduction to business</i>.
+        <a href="https://openstax.org/books/introduction-business/pages/2-5-trends-in-ethics-and-corporate-social-responsibility"
+        target="_blank" rel="noopener noreferrer">
+        https://openstax.org/books/introduction-business/pages/2-5-trends-in-ethics-and-corporate-social-responsibility
+        </a>
+    </p>
+
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>SMOKIN EMBERS 225</h2>
+
+    <p>
+        Committed to Quality, Integrity and Community Responsibility.
+    </p>
+
+    <p class="copyright">
+        &copy; 2026 Smokin Embers 225. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>
